@@ -1,0 +1,102 @@
+[
+  {
+    "name": "IT Operations Dashboard",
+    "repo": "it-operations-dashboard",
+    "status": "In Progress",
+    "progress": 35,
+    "category": "IT Operations",
+    "stack": [
+      "Python",
+      "HTML",
+      "JSON"
+    ],
+    "description": "A lightweight portfolio dashboard for tracking project status, ownership, milestones and recent activity.",
+    "start_date": "2026-12-22",
+    "last_updated": "2026-12-22",
+    "demo": true
+  },
+  {
+    "name": "MikroTik Network Automation",
+    "repo": "mikrotik-network-automation",
+    "status": "In Progress",
+    "progress": 20,
+    "category": "Networking",
+    "stack": [
+      "RouterOS",
+      "MikroTik",
+      "WireGuard"
+    ],
+    "description": "Documented RouterOS examples for routing, VPN operations, monitoring and safe configuration backups.",
+    "start_date": "2026-12-22",
+    "last_updated": "2026-12-22",
+    "demo": true
+  },
+  {
+    "name": "Enterprise Network Design Lab",
+    "repo": "enterprise-network-design",
+    "status": "Planned",
+    "progress": 10,
+    "category": "Networking & Security",
+    "stack": [
+      "Cisco IOS",
+      "VLAN",
+      "Fortinet",
+      "Wi-Fi"
+    ],
+    "description": "Reference lab designs for segmented enterprise networks, VLAN trunks, access switching and firewall boundaries.",
+    "start_date": "2026-12-22",
+    "last_updated": "2026-12-22",
+    "demo": true
+  },
+  {
+    "name": "Azure & Microsoft 365 Toolkit",
+    "repo": "azure-m365-toolkit",
+    "status": "Planned",
+    "progress": 10,
+    "category": "Cloud & Identity",
+    "stack": [
+      "PowerShell",
+      "Microsoft 365",
+      "Entra ID",
+      "Azure"
+    ],
+    "description": "Reusable administrative checklists and safe reporting scripts for Microsoft cloud and identity operations.",
+    "start_date": "2026-12-22",
+    "last_updated": "2026-12-22",
+    "demo": true
+  },
+  {
+    "name": "Linux Server Hardening",
+    "repo": "linux-server-hardening",
+    "status": "Planned",
+    "progress": 10,
+    "category": "Linux & Security",
+    "stack": [
+      "Ubuntu",
+      "Bash",
+      "SSH",
+      "UFW"
+    ],
+    "description": "A read-only baseline audit and practical hardening guidance for Ubuntu server deployments.",
+    "start_date": "2026-12-22",
+    "last_updated": "2026-12-22",
+    "demo": true
+  },
+  {
+    "name": "IT Service Management Toolkit",
+    "repo": "it-service-management-toolkit",
+    "status": "Planned",
+    "progress": 10,
+    "category": "ITSM",
+    "stack": [
+      "ITIL",
+      "SLA",
+      "Incident",
+      "Problem"
+    ],
+    "description": "Practical service-management templates for incident handling, root-cause analysis, service reviews and SLA reporting.",
+    "start_date": "2026-12-22",
+    "last_updated": "2026-12-22",
+    "demo": true
+  }
+]
